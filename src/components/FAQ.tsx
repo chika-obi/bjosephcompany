@@ -37,7 +37,7 @@ export default function FAQ() {
       {/* Background motif */}
       <div className="absolute inset-0 z-0 opacity-[0.03] pointer-events-none grayscale contrast-200">
         <img 
-          src="/pop10.jpeg" 
+          src="pop10.jpeg" 
           alt="Architectural Motif" 
           className="w-full h-full object-cover scale-150 rotate-12"
           referrerPolicy="no-referrer"

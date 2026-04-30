@@ -156,7 +156,7 @@ export default function App() {
             >
               <div className="h-24 w-auto mb-4">
                 <img 
-                  src="/logo.jpeg" 
+                  src="logo.jpeg" 
                   className="h-full w-auto object-contain mix-blend-screen brightness-125" 
                   alt="B JOSEPH" 
                   referrerPolicy="no-referrer"
@@ -193,7 +193,7 @@ export default function App() {
         {/* Background Image Layer */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/pop10.jpeg" 
+            src="pop10.jpeg" 
             alt="Hero Background" 
             className="w-full h-full object-cover opacity-40 scale-110 pointer-events-none"
             referrerPolicy="no-referrer"
@@ -646,7 +646,7 @@ export default function App() {
               <div className="relative w-64 h-auto mb-4 transition-all duration-500 group-hover:scale-105">
                 <div className="absolute inset-0 bg-gold/5 blur-3xl rounded-full opacity-50 transition-opacity duration-700" />
                 <img 
-                  src="/logo.jpeg" 
+                  src="logo.jpeg" 
                   alt="B Joseph Logo" 
                   className="relative z-10 w-full h-auto mix-blend-screen opacity-90 brightness-110 contrast-125" 
                   referrerPolicy="no-referrer" 

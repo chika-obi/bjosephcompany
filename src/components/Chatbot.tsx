@@ -100,7 +100,7 @@ export default function Chatbot() {
             <div className="p-5 gold-gradient flex items-center justify-between">
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-full bg-luxury-black/20 flex items-center justify-center p-1 border border-white/20">
-                  <img src="/logo.jpeg" alt="Logo" className="w-full h-full object-contain" referrerPolicy="no-referrer" onError={(e) => (e.currentTarget.src = 'https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&q=80&w=100')} />
+                  <img src="logo.jpeg" alt="Logo" className="w-full h-full object-contain" referrerPolicy="no-referrer" onError={(e) => (e.currentTarget.src = 'https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&q=80&w=100')} />
                 </div>
                 <div>
                   <h3 className="text-luxury-black font-bold text-sm">BJ Design Assistant</h3>

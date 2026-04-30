@@ -25,7 +25,7 @@ export default function About() {
       {/* Background accents & Images */}
       <div className="absolute top-0 right-0 w-[600px] h-full pointer-events-none opacity-5">
         <img 
-          src="/pop10.jpeg" 
+          src="pop10.jpeg" 
           alt="Architectural Accent" 
           className="w-full h-full object-cover blur-[2px]"
           referrerPolicy="no-referrer"
@@ -91,7 +91,7 @@ export default function About() {
                 <div className="absolute -inset-4 bg-gold/5 blur-2xl rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
                 <div className="relative glass-card rounded-3xl overflow-hidden aspect-[4/5] border border-white/10 shadow-2xl">
                   <img 
-                    src="/md.jpeg" 
+                    src="md.jpeg" 
                     alt="Managing Director - Corporate"
                     className="w-full h-full object-cover transition-all duration-700 group-hover:scale-110" 
                     referrerPolicy="no-referrer"
@@ -115,7 +115,7 @@ export default function About() {
                 <div className="absolute -inset-4 bg-gold/10 blur-2xl rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
                 <div className="relative glass-card rounded-3xl overflow-hidden aspect-[4/5] border-2 border-gold/20 shadow-[0_20px_50px_rgba(0,0,0,0.5)]">
                   <img 
-                    src="/guy_installing_pop.jpeg" 
+                    src="guy_installing_pop.jpeg" 
                     alt="Managing Director on Site"
                     className="w-full h-full object-cover transition-all duration-700 group-hover:scale-110" 
                     referrerPolicy="no-referrer"
@@ -140,7 +140,7 @@ export default function About() {
                 <div className="absolute -inset-4 bg-gold/5 blur-2xl rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
                 <div className="relative glass-card rounded-3xl overflow-hidden aspect-square border border-white/20 shadow-2xl">
                   <img 
-                    src="/painting.jpeg" 
+                    src="painting.jpeg" 
                     alt="Professional Painting Work"
                     className="w-full h-full object-cover transition-all duration-700 group-hover:scale-110" 
                     referrerPolicy="no-referrer"
