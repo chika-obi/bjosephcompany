@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, Suspense } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import Lenis from 'lenis';
 
@@ -46,8 +46,9 @@ export default function App() {
     
     try {
       const LenisClass = (Lenis as any).default || Lenis;
-      if (typeof LenisClass === 'function') {
-        lenisInst = new LenisClass({
+      if (typeof LenisClass === 'function' || (typeof Lenis === 'function')) {
+        const Constructor = typeof LenisClass === 'function' ? LenisClass : Lenis;
+        lenisInst = new Constructor({
           duration: 1.5,
           easing: (t: number) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
           orientation: 'vertical',
@@ -56,7 +57,7 @@ export default function App() {
         });
 
         const raf = (time: number) => {
-          lenisInst.raf(time);
+          if (lenisInst) lenisInst.raf(time);
           requestAnimationFrame(raf);
         };
         requestAnimationFrame(raf);
@@ -180,7 +181,7 @@ export default function App() {
             >
               <div className="h-24 w-auto mb-4">
                 <img 
-                  src="logo.jpeg" 
+                  src="/logo.jpeg" 
                   className="h-full w-auto object-contain mix-blend-screen brightness-125" 
                   alt="B JOSEPH" 
                   referrerPolicy="no-referrer"
@@ -217,7 +218,7 @@ export default function App() {
         {/* Background Image Layer */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="pop10.jpeg" 
+            src="/pop10.jpeg" 
             alt="Hero Background" 
             className="w-full h-full object-cover opacity-40 scale-110 pointer-events-none"
             referrerPolicy="no-referrer"
@@ -228,8 +229,10 @@ export default function App() {
         </div>
 
         {/* 3D Scene Background Layer */}
-        <div className="absolute inset-0 z-10 opacity-70 mix-blend-screen">
-          <ThreeScene />
+        <div className="absolute inset-0 z-10 opacity-70 mix-blend-screen overflow-hidden">
+          <Suspense fallback={<div className="w-full h-full bg-luxury-black/20" />}>
+            <ThreeScene />
+          </Suspense>
           {/* Subtle Ambient Vignette and Gradients */}
           <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-luxury-black via-luxury-black/60 to-transparent pointer-events-none" />
           <div className="absolute inset-x-0 top-0 h-1/3 bg-gradient-to-b from-luxury-black via-transparent to-transparent pointer-events-none" />
@@ -669,7 +672,7 @@ export default function App() {
               <div className="relative w-64 h-auto mb-4 transition-all duration-500 group-hover:scale-105">
                 <div className="absolute inset-0 bg-gold/5 blur-3xl rounded-full opacity-50 transition-opacity duration-700" />
                 <img 
-                  src="logo.jpeg" 
+                  src="/logo.jpeg" 
                   alt="B Joseph Logo" 
                   className="relative z-10 w-full h-auto mix-blend-screen opacity-90 brightness-110 contrast-125" 
                   referrerPolicy="no-referrer" 

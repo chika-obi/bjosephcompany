@@ -3,19 +3,19 @@ import { motion, AnimatePresence } from 'motion/react';
 import { Camera, ExternalLink, X, Maximize2, ChevronLeft, ChevronRight, Search, Share2, Twitter, Facebook, MessageSquare } from 'lucide-react';
 
 const projects = [
-  { title: "Symmetric Living POP", category: "Ceiling Design", image: "pop1.jpeg" },
-  { title: "Golden Glow Corridor", category: "Interior Finishing", image: "pop2.jpeg" },
-  { title: "Geometric Masterpiece", category: "POP Artistry", image: "pop3.jpeg" },
-  { title: "Modern Ambient Lounge", category: "Wall Designs", image: "pop4.jpeg" },
-  { title: "Luxury Suite Finishing", category: "Full Finishing", image: "pop5.jpeg" },
-  { title: "Artistic Circular POP", category: "Ceiling Design", image: "pop6.jpeg" },
-  { title: "Refined Texture Walls", category: "Wall Designs", image: "pop7.jpeg" },
-  { title: "Grand Hall Ceiling", category: "POP Artistry", image: "pop8.jpeg" },
-  { title: "Minimalist Loft Finish", category: "Interior Finishing", image: "pop9.jpeg" },
-  { title: "Bespoke Lighting POP", category: "Ceiling Design", image: "pop10.jpeg" },
-  { title: "Elegant Dining Space", category: "Wall Designs", image: "pop11.jpeg" },
-  { title: "Architectural Precision", category: "Full Finishing", image: "pop12.jpeg" },
-  { title: "Royal Living Accents", category: "Interior Finishing", image: "pop13.jpeg" }
+  { title: "Symmetric Living POP", category: "Ceiling Design", image: "/pop1.jpeg" },
+  { title: "Golden Glow Corridor", category: "Interior Finishing", image: "/pop2.jpeg" },
+  { title: "Geometric Masterpiece", category: "POP Artistry", image: "/pop3.jpeg" },
+  { title: "Modern Ambient Lounge", category: "Wall Designs", image: "/pop4.jpeg" },
+  { title: "Luxury Suite Finishing", category: "Full Finishing", image: "/pop5.jpeg" },
+  { title: "Artistic Circular POP", category: "Ceiling Design", image: "/pop6.jpeg" },
+  { title: "Refined Texture Walls", category: "Wall Designs", image: "/pop7.jpeg" },
+  { title: "Grand Hall Ceiling", category: "POP Artistry", image: "/pop8.jpeg" },
+  { title: "Minimalist Loft Finish", category: "Interior Finishing", image: "/pop9.jpeg" },
+  { title: "Bespoke Lighting POP", category: "Ceiling Design", image: "/pop10.jpeg" },
+  { title: "Elegant Dining Space", category: "Wall Designs", image: "/pop11.jpeg" },
+  { title: "Architectural Precision", category: "Full Finishing", image: "/pop12.jpeg" },
+  { title: "Royal Living Accents", category: "Interior Finishing", image: "/pop13.jpeg" }
 ];
 
 export default function Portfolio() {

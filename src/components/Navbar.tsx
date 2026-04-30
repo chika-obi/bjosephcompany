@@ -61,7 +61,7 @@ export default function Navbar() {
         >
           <div className="h-9 md:h-12 w-auto mb-1 flex items-center justify-center">
             <img 
-              src="logo.jpeg" 
+              src="/logo.jpeg" 
               alt="B Joseph Logo" 
               className="h-full w-auto object-contain mix-blend-screen brightness-110 contrast-125 opacity-90"
               referrerPolicy="no-referrer"
