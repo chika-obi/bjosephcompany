@@ -1,4 +1,4 @@
-import { motion } from 'motion/react';
+import { motion } from 'framer-motion';
 import { Award, History, Target, CheckCircle2, ShieldCheck, User } from 'lucide-react';
 
 export default function About() {

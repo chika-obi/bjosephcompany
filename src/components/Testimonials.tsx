@@ -1,4 +1,4 @@
-import { motion } from 'motion/react';
+import { motion } from 'framer-motion';
 import { Quote, Star, CheckCircle2, User } from 'lucide-react';
 
 const testimonials = [

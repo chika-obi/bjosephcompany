@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { motion, AnimatePresence } from 'motion/react';
+import { motion, AnimatePresence } from 'framer-motion';
 import { Camera, ExternalLink, X, Maximize2, ChevronLeft, ChevronRight, Search, Share2, Twitter, Facebook, MessageSquare } from 'lucide-react';
 
 const projects = [

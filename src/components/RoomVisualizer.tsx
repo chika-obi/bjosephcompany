@@ -11,7 +11,7 @@ import {
   Environment,
   ContactShadows
 } from '@react-three/drei';
-import { motion, AnimatePresence } from 'motion/react';
+import { motion, AnimatePresence } from 'framer-motion';
 import { 
   Paintbrush, 
   Layout, 

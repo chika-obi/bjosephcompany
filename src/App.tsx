@@ -1,5 +1,5 @@
 import { useState, useEffect, Suspense } from 'react';
-import { motion, AnimatePresence } from 'motion/react';
+import { motion, AnimatePresence } from 'framer-motion';
 import Lenis from 'lenis';
 
 import ThreeScene from './components/ThreeScene';
@@ -41,39 +41,14 @@ export default function App() {
   const [isLoading, setIsLoading] = useState(true);
 
   useEffect(() => {
-    // Initialize Smooth Scroll with safety check
-    let lenisInst: any = null;
-    
-    try {
-      const LenisClass = (Lenis as any).default || Lenis;
-      if (typeof LenisClass === 'function' || (typeof Lenis === 'function')) {
-        const Constructor = typeof LenisClass === 'function' ? LenisClass : Lenis;
-        lenisInst = new Constructor({
-          duration: 1.5,
-          easing: (t: number) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-          orientation: 'vertical',
-          gestureOrientation: 'vertical',
-          smoothWheel: true,
-        });
-
-        const raf = (time: number) => {
-          if (lenisInst) lenisInst.raf(time);
-          requestAnimationFrame(raf);
-        };
-        requestAnimationFrame(raf);
-      }
-    } catch (err) {
-      console.warn('Lenis failed to initialize:', err);
-    }
+    // Scroll to top on fresh load
+    window.scrollTo(0, 0);
 
     const timer = setTimeout(() => {
       setIsLoading(false);
     }, 2000);
 
-    return () => {
-      clearTimeout(timer);
-      if (lenisInst) lenisInst.destroy();
-    };
+    return () => clearTimeout(timer);
   }, []);
 
   const handleScrollTo = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
@@ -233,7 +208,6 @@ export default function App() {
           <Suspense fallback={<div className="w-full h-full bg-luxury-black/20" />}>
             <ThreeScene />
           </Suspense>
-          {/* Subtle Ambient Vignette and Gradients */}
           <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-luxury-black via-luxury-black/60 to-transparent pointer-events-none" />
           <div className="absolute inset-x-0 top-0 h-1/3 bg-gradient-to-b from-luxury-black via-transparent to-transparent pointer-events-none" />
         </div>
