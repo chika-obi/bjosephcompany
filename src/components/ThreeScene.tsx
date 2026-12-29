@@ -2,7 +2,6 @@ import { useRef } from 'react';
 import { Canvas, useFrame } from '@react-three/fiber';
 import { 
   Float, 
-  Environment, 
   ContactShadows, 
   PresentationControls, 
   Torus,
@@ -13,6 +12,7 @@ import {
   RoundedBox
 } from '@react-three/drei';
 import * as THREE from 'three';
+import ProceduralEnvironment from './ProceduralEnvironment';
 
 // --- THE MASTER POP INSTALLATION CONCEPT (KEPT AT THE TOP) ---
 function MasterPOPConcept() {
@@ -153,7 +153,7 @@ export default function ThreeScene() {
         />
         
         <GridAtmosphere />
-        <Environment preset="studio" />
+        <ProceduralEnvironment />
       </Canvas>
 
       {/* LUXURY UI HUD OVERLAY REMOVED */}

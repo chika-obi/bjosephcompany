@@ -8,9 +8,9 @@ import {
   RoundedBox,
   Text,
   Float,
-  Environment,
   ContactShadows
 } from '@react-three/drei';
+import ProceduralEnvironment from './ProceduralEnvironment';
 import { motion, AnimatePresence } from 'framer-motion';
 import { 
   Paintbrush, 
@@ -350,7 +350,7 @@ export default function RoomVisualizer() {
                       autoRotateSpeed={0.5} 
                     />
                     
-                    <Stage environment="city" intensity={0.6}>
+                    <Stage environment={null} intensity={0.6}>
                       <Room 
                         wallColor={wallColor.hex} 
                         ceilingStyle={ceiling} 
@@ -358,7 +358,7 @@ export default function RoomVisualizer() {
                       />
                     </Stage>
 
-                    <Environment preset="city" blur={0.8} />
+                    <ProceduralEnvironment intensity={0.8} />
                     <ContactShadows resolution={1024} scale={15} blur={2} opacity={0.6} far={10} color="#000000" />
                   </Suspense>
                 </Canvas>
